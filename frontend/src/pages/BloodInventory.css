@@ -1,0 +1,93 @@
+.inventory-container {
+  margin-top: 2rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+.inventory-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.inventory-row:last-child {
+  border-bottom: none;
+}
+
+.inventory-row:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.blood-type-col {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.blood-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.blood-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-main);
+}
+
+.qty-col {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text-main);
+}
+
+.pill-col {
+  display: flex;
+  align-items: center;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.pill .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.pill.success {
+  background-color: var(--success-soft);
+  color: var(--success);
+}
+.pill.success .dot { background-color: var(--success); }
+
+.pill.neutral {
+  background-color: #f1f5f9;
+  color: var(--text-muted);
+}
+.pill.neutral .dot { background-color: var(--text-muted); }
+
+.pill.warning {
+  background-color: var(--warning-soft);
+  color: #d97706;
+}
+.pill.warning .dot { background-color: #d97706; }

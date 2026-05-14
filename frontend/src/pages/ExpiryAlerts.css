@@ -1,0 +1,218 @@
+.expiry-alerts-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Summary Header Cards --- */
+.alerts-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.summary-stat-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.summary-stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon-box.red { background: #fef2f2; color: #ef4444; }
+.stat-icon-box.yellow { background: #fffbeb; color: #f59e0b; }
+.stat-icon-box.blue { background: #eff6ff; color: #3b82f6; }
+
+.stat-info h4 {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.25rem;
+}
+
+.stat-info p {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+/* --- Alert Sections --- */
+.urgency-section {
+  margin-bottom: 3rem;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  font-weight: 700;
+  color: var(--text-main);
+  font-size: 1.1rem;
+}
+
+.section-label .count-badge {
+  background: var(--bg-main);
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  border: 1px solid var(--border);
+}
+
+/* --- Modern Alert Card --- */
+.alert-card-premium {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.alert-card-premium:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border-color: #e2e8f0;
+}
+
+.alert-card-premium::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+}
+
+.alert-card-premium.level-critical::before { background: #ef4444; }
+.alert-card-premium.level-warning::before { background: #f59e0b; }
+.alert-card-premium.level-info::before { background: #3b82f6; }
+
+.card-left-side {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.blood-type-circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.batch-details h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 0.25rem;
+}
+
+.batch-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.card-right-side {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.expiry-countdown {
+  text-align: right;
+}
+
+.expiry-countdown .time-left {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ef4444;
+}
+
+.expiry-countdown .date-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.action-btn-premium {
+  padding: 0.6rem 1.25rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.action-btn-premium.dispose {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+.action-btn-premium.dispose:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.action-btn-premium.prioritize {
+  background: #eff6ff;
+  color: #3b82f6;
+}
+
+.action-btn-premium.prioritize:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+/* Animations */
+@keyframes pulse-red {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+  70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+.pulse-critical {
+  animation: pulse-red 2s infinite;
+}

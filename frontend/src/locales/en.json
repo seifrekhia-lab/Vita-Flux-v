@@ -1,0 +1,42 @@
+{
+  "common": {
+    "dashboard": "Dashboard",
+    "inventory": "Inventory",
+    "add_blood": "Add / Remove",
+    "alerts": "Alerts",
+    "reports": "Reports",
+    "network": "Network",
+    "logout": "Logout",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "search": "Search..."
+  },
+  "dashboard": {
+    "title": "Dashboard Overview",
+    "subtitle": "Overview of current blood inventory and alerts",
+    "current_stock": "CURRENT STOCK",
+    "added_today": "ADDED TODAY",
+    "expiring_soon": "EXPIRING SOON",
+    "low_stock": "LOW STOCK ALERTS",
+    "distribution": "STOCK DISTRIBUTION",
+    "critical_alerts": "CRITICAL ALERTS",
+    "total_bags": "TOTAL BAGS"
+  },
+  "reports": {
+    "title": "Predictive Intelligence & Reports",
+    "subtitle": "AI-driven analytics and forecasting",
+    "predictions": "Smart Predictions",
+    "forecast": "Next 7 Days Forecast",
+    "stock_exhaustion": "Stock Exhaustion",
+    "demand_surge": "Expected Demand Surge",
+    "expiry_risk": "Expiry Risk Analysis",
+    "days_left": "Days Left",
+    "predicted_volume": "Predicted Volume",
+    "units_at_risk": "Units at Risk",
+    "efficiency": "Usage Efficiency",
+    "wastage": "Wastage Rate",
+    "saved": "Units Saved"
+  }
+}
